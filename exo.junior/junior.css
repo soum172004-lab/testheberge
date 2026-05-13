@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+body{
+    font-family: "lato",sans-serif;
+    background-color: black;
+    padding: 0;
+    margin: 0;
+    color:white;
+}
+.page{
+    margin: 20px 80px;
+}
+/*barre de navigation */
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    position: sticky;
+    top:0; 
+    background-color: black;
+    padding: 10px 0px;
+}
+.onglet{
+     display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+
+}
+.onglet a{
+    margin-right: 20px;
+    cursor: pointer;
+}
+.buttom button{
+    padding: 13px 20px;
+    border: none;
+    background-color: red;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+}
+.buttom .login{
+    background-color: inherit;
+    margin-right: 20px;
+    color: #8f8f8f;
+
+
+}
+.buttom .registre{
+    background-color: palevioletred;
+    margin-right: 20px;
+    color: white;
+
+
+}
+/* fin barre de navigation */
+
+/*partie header*/
+
+header{
+    margin-top: 40px;
+    background:url("https://i.etsystatic.com/25880893/r/il/12256e/6615546445/il_570xN.6615546445_asj3.jpg "); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: auto;
+    
+}
+header h1{
+    text-align: center;
+    font-size: 60px;
+    padding: 150px;
+
+
+}
+/*fin partie header*/
+
+/*pied de page*/
+footer{
+    background-color: #1a1a1a;
+    padding: 25px 100px;
+    color: #828282;
+}
+.colonnes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+/*fin pied de page*/
+@media screen and (max-width:640px){
+    .page{
+        margin: 10px;
+    }
+    header{
+        margin-top: 20px;
+        background-size:250px 250px;
+    }
+    header h1{
+        font-size: 30px;
+        padding: 100px;
+    }
+    .onglet{
+        display: none;
+    }
+}
